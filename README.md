@@ -1,11 +1,21 @@
-# Engineering & Research — Praneeth Aravelli
+# Praneeth Aravelli — Engineering portfolio (v2)
+A research-first website with a local-first project management desk.
 
-Editorial-style portfolio with distinct Overview, Projects, Research, and About sections, plus separate project case studies and working research prospectuses.
+## Pages
+- `index.html` — featured research and action-led introduction.
+- `work.html` — six project files with honest stages and measurement criteria.
+- `projects/*.html` — methods, evidence boundaries, and measurable next actions.
+- `research.html` / `research/*.html` — working prospectuses, not published papers.
+- `desk.html` — add, edit, filter, prioritize, and complete tasks across six workstreams.
+- `about.html` — personal background and technical approach.
 
-This branch is a reviewable redesign of the existing GitHub Pages project. **Merge the PR to publish.** Static HTML/CSS/JS only; no build step. GitHub Pages source should be main / root.
+## Project desk / privacy
+The project desk stores tasks in **localStorage on the device and browser that you use**. The tracker is not cloud-synced, is not a shared project management service, and does not publish task changes to GitHub. Use Export JSON and Import JSON to back up work. Clearing site/browser data may erase local task history.
 
-## Editorial integrity
-The Rebound and DropGuard prospectuses are proposed research, not published papers. Diagrams are conceptual. The FlameX page documents student analysis, not new NASA experiments. Claims are clearly bounded by existing evidence.
+All 16 initial tasks are **To do**; they are suggested work items, not fabricated achievements. Statuses are managed by the user.
 
-## Editing
-The design system is in assets/site.css. Shared layout markup is output in each HTML file for zero-build hosting. All internal links are relative for repository subpath deployment.
+## Editorial policy
+Descriptions begin with verbs and name measurable variables without pretending to have achieved them. Outcomes are separated from aims; diagrams are conceptual; student-reported service counts need record-based support before being presented as audited numbers.
+
+## Site style
+Midnight indigo, ultramarine, signal-orange punctuation and warm paper. See `assets/site.css` to edit. No build step; root files deploy directly on GitHub Pages.
