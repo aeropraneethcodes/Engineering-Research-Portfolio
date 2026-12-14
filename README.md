@@ -1,21 +1,18 @@
-# Praneeth Aravelli — Engineering portfolio (v2)
-A research-first website with a local-first project management desk.
+# Praneeth Aravelli | Engineering and research
 
-## Pages
-- `index.html` — featured research and action-led introduction.
-- `work.html` — six project files with honest stages and measurement criteria.
-- `projects/*.html` — methods, evidence boundaries, and measurable next actions.
-- `research.html` / `research/*.html` — working prospectuses, not published papers.
-- `desk.html` — add, edit, filter, prioritize, and complete tasks across six workstreams.
-- `about.html` — personal background and technical approach.
+This is a static portfolio built for GitHub Pages. Publish the repository root on main. No package install, external font service or build step is required. To preview, serve this directory over HTTP.
 
-## Project desk / privacy
-The project desk stores tasks in **localStorage on the device and browser that you use**. The tracker is not cloud-synced, is not a shared project management service, and does not publish task changes to GitHub. Use Export JSON and Import JSON to back up work. Clearing site/browser data may erase local task history.
+## Editing the site
 
-All 16 initial tasks are **To do**; they are suggested work items, not fabricated achievements. Statuses are managed by the user.
+- The homepage is in `index.html`. The three transparent rocket renders share a coordinate system. Preserve their canvas sizes to keep the assembled and exploded views aligned.
+- `work.html` lists six projects. Project stories are in `projects/`. The research index and two proposals live at `research.html` and `research/`.
+- Each HTML file includes its navigation and footer. Shared styles, interaction code and local fonts are in `assets/`.
+- The rocket, satellite, chassis and DropGuard images illustrate design concepts. They are not flight photographs.
+- The project desk uses the original `praneeth.desk.v2` localStorage key and version 2 import/export format. Its tasks remain in the current browser and origin. Export a backup before clearing browser data.
+- The font licenses are in `assets/fonts/licenses.txt`.
 
-## Editorial policy
-Descriptions begin with verbs and name measurable variables without pretending to have achieved them. Outcomes are separated from aims; diagrams are conceptual; student-reported service counts need record-based support before being presented as audited numbers.
+## FlameX plot
 
-## Site style
-Midnight indigo, ultramarine, signal-orange punctuation and warm paper. See `assets/site.css` to edit. No build step; root files deploy directly on GitHub Pages.
+The plot uses the [project data snapshot](https://github.com/aeropraneethcodes/flamex-intelligence/blob/ffaa495c786286a3548bb60fb22f3c0b5c30aa71/FlameX_Intelligence/data/flame_intelligence_master.csv). Of 274 records, 258 contain both initial oxygen fraction and burning rate. The two fits are ordinary least squares with intercept, using oxygen as a fraction. Residual variance is the sum of squared residuals divided by n − 2 in each group. For the sensitivity check, exclude Cook’s distances above 4/258 in the fuel-by-oxygen interaction model and refit both lines. Rate units in the supplied CSV are ambiguous.
+
+Both the static `assets/flex.svg` thumbnail and the interactive SVG in `projects/flamex.html` show the full dataset used for the comparison. Update both plots and the counts in `assets/site.js` when changing the dataset.

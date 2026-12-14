@@ -1,0 +1,43 @@
+.desk section{border-top:1px solid var(--rule);padding-block:3.5rem}
+.desk h2{font-size:clamp(1.75rem,3vw,2.9rem)}
+.desk h2+p{margin-top:1rem;color:var(--muted)}
+.desk-stats,.desk-toolbar,.form-grid,.desk-matrix-row,.desk-task{display:grid;gap:1rem}
+.desk-stats,.desk-toolbar{grid-template-columns:repeat(3,1fr);margin-bottom:1.8rem}
+.desk-stats div{display:flex;flex-direction:column;border-left:3px solid var(--gold);padding-left:1rem}
+.desk-stats span{font-size:2rem;font-weight:700;letter-spacing:-.055em;line-height:1.2}
+.desk-stats small,.desk-task-meta,.desk-matrix-output,.desk-matrix-phase,.desk label,.desk-small{font-size:.9rem}
+.desk label{font-weight:700}
+.desk :is(select,input,textarea){color:var(--ink);border:1px solid #afb5b3;border-radius:4px;background:#fff;display:block;width:100%;min-width:0;font-size:1rem;padding:.7rem;font-weight:400}
+.desk label>:is(select,input,textarea){margin-top:.4rem}
+.desk-task,.desk-matrix-row{grid-template-columns:minmax(0,1fr) auto;padding:1.4rem 0;border-top:1px solid var(--rule);align-items:center}
+.desk-task-title{font-size:1.16rem}
+.desk-task-meta,.desk-task-actions,.desk-form-actions{gap:1rem;flex-wrap:wrap}
+.desk-task-meta,.desk-notes,.desk-evidence,.desk-matrix-output,.desk-matrix-phase{color:var(--muted)}
+.desk-task-meta{margin-bottom:.35rem}
+.desk-notes,.desk-task-title,.desk-evidence{white-space:pre-line;overflow-wrap:anywhere}
+.desk-notes{margin-top:.5rem}
+.desk .desk-status-select{width:10rem}
+.desk-small{padding:.55rem 0;text-decoration:underline;text-underline-offset:3px}
+.danger{color:#99280a}
+.form-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:1rem}
+.form-grid .full{grid-column:1/-1}
+.desk-matrix{margin-top:1.8rem}
+.desk-matrix-row{width:100%;grid-template-columns:1.15fr 1.5fr 1.15fr 1fr;text-align:left}
+.desk-matrix-row:hover .desk-matrix-name{text-decoration:underline;text-underline-offset:.25rem}
+.desk-matrix-name{font-size:1.1rem;font-weight:700}
+.desk-backup{display:flex;gap:1rem;flex-wrap:wrap;align-content:flex-start}
+.desk-backup p{width:100%}
+.desk-import{position:relative;overflow:hidden}
+.desk-import input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.desk-import:focus-within{outline:3px solid #2978c3;outline-offset:4px}
+@media(max-width:790px){
+ .desk section{padding-block:2.5rem}
+ .desk-toolbar,.desk-task,.form-grid{grid-template-columns:minmax(0,1fr)}
+ .desk-matrix-row{grid-template-columns:1fr 1fr;gap:.5rem;align-items:start}
+ .desk-task-actions{gap:.7rem}
+ .desk .desk-status-select{width:8.5rem;padding-inline:.4rem}
+ .desk-stats div{padding-left:.6rem}
+ .desk-stats small{font-size:.81rem}
+ .desk .btn{font-size:.91rem}
+ .desk-form{min-width:0}
+}
