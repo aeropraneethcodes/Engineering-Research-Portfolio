@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ECHOLOCK · Praneeth Aravelli</title>
+  <meta name="description" content="Houston says 147. The crew reads back 247. Could showing a speech recognizer the first message make it miss the mistake?">
+  <meta name="theme-color" content="#f8f8f5">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff" href="../assets/fonts/Inter_700Bold.woff" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap top">
+    <a href="../index.html" class="identity" aria-label="Praneeth Aravelli home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 40" fill="none" aria-hidden="true"><path d="M0 37 16 3h19c9.2 0 13.5 6.1 9 14.6-3.1 5.9-7.4 8.4-15 8.4H17l-5.2 11H0Zm21-19h9.8c4.8 0 6.3-6.5 2.2-6.5h-8.8Z" fill-rule="evenodd" fill="currentColor"/><path d="M23 37 50 3h10l8.6 34H57.5L52 15 36 37Z" fill="currentColor"/><path d="M40 37 47 28h22l-4.2 9Z" fill="#ffca17"/></svg><span>Praneeth Aravelli</span></a>
+    <button class="hamburger" aria-controls="primary" aria-expanded="false" hidden>Menu <span></span></button>
+    <nav id="primary" aria-label="Main"><a href="../index.html">Home</a><a href="../work.html" aria-current="page">Projects</a><a href="../research.html">Research</a><a href="../about.html">About</a><a class="github" href="https://github.com/aeropraneethcodes"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .8C5.7.8.6 5.9.6 12.2c0 5 3.25 9.3 7.78 10.8.56.1.78-.25.78-.55l-.02-2.12c-3.17.69-3.84-1.34-3.84-1.34-.52-1.3-1.27-1.66-1.27-1.66-1.04-.7.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.52-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.45-2.27 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.3 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.14-1.17 3.14-1.17.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.08 0 4.39-2.68 5.35-5.23 5.64.41.36.78 1.06.78 2.13v3.1c0 .31.2.66.79.55a11.39 11.39 0 0 0-3.63-22.2Z"/></svg>GitHub</a></nav>
+  </div>
+</header>
+<main id="main">
+<div class="project-head wrap split">
+ <div><p class="eyebrow">ISEF project in progress</p><h1>ECHOLOCK</h1><p class="lead">Houston says “one four seven.” The crew says “two four seven.” What if a speech recognizer knows the first number and quietly changes the reply to match it?</p><div class="detail">Team study &nbsp; / &nbsp; Pilot in planning</div></div>
+ <figure class="readback">
+ <div class="read-header"><span>Sample readback</span><span>Illustration</span></div>
+ <div class="exchange">
+  <div>Houston<strong><b>1</b>47</strong></div>
+  <div>Crew reply<strong><b>2</b>47</strong></div>
+ </div>
+ <div class="read-pick" role="group" aria-label="Text shown to the recognizer">
+  <button type="button" aria-pressed="true" data-mode="blind">Reply only</button>
+  <button type="button" aria-pressed="false" data-mode="prior">With instruction</button>
+ </div>
+ <figcaption aria-live="polite"><span>Possible transcript</span><strong class="read-result">247</strong>
+ <p class="read-explain">The transcript matches what the crew said. The mismatch with Houston is visible.</p></figcaption>
+</figure>
+</div>
+<div class="article-wrap">
+ <article class="article wrap"><section id="origin"><h2>Try the same reply twice</h2><p>Choose “With instruction” in the example. The reply stays the same. The only thing we change is whether the recognizer has seen Houston’s message. If the transcript changes from 247 to 147, the two sides look like they agree.</p><p>The numbers here illustrate one possible outcome. We haven’t measured how often it happens yet.</p></section>
+<section id="problem"><h2>Why a correct instruction could cause trouble</h2><p>In a readback, someone repeats an instruction so the sender can catch a mistake. The first message is a useful clue, especially over a noisy connection. But the one time a person repeats the wrong digit is exactly when the difference matters most.</p><p>That’s the question my teammates and I are taking into our science fair project. We’re starting with synthetic voices and short sample codes so we know exactly what the reply should say.</p></section>
+<section id="method"><h2>What we’ll compare</h2><p>We plan to run identical recordings through the same recognizer with different text prompts. We’ll count the cases where context hides a real mistake and the cases where it helps the software catch one. We’ll also check correct replies for false alarms.</p><p>We have a pilot schedule and starter code. The study is still in preparation, and the illustration above uses invented transcripts.</p><a class="inline" href="../research/echolock-prospectus.html">Read the ECHOLOCK study plan</a></section>
+</article>
+</div>
+<div class="next wrap">
+ <a class="inline" href="../work.html">All projects</a>
+ <a href="../desk.html?project=echolock">Project desk</a>
+ <a class="inline" href="science-olympiad.html">Next · Science Olympiad</a>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-main">
+      <div><a href="../index.html" class="identity" aria-label="Praneeth Aravelli home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 40" fill="none" aria-hidden="true"><path d="M0 37 16 3h19c9.2 0 13.5 6.1 9 14.6-3.1 5.9-7.4 8.4-15 8.4H17l-5.2 11H0Zm21-19h9.8c4.8 0 6.3-6.5 2.2-6.5h-8.8Z" fill-rule="evenodd" fill="currentColor"/><path d="M23 37 50 3h10l8.6 34H57.5L52 15 36 37Z" fill="currentColor"/><path d="M40 37 47 28h22l-4.2 9Z" fill="#ffca17"/></svg><span>Praneeth Aravelli</span></a><p>North Carolina School of Science and Mathematics<br>Class of 2028</p></div>
+      <div class="links"><a href="../work.html">Projects</a><a href="../research.html">Research</a><a href="../about.html">About</a></div>
+      <div class="links"><a href="https://www.linkedin.com/in/praneeth-aravelli-a4b941316/">LinkedIn</a><a href="https://github.com/aeropraneethcodes">GitHub</a><a href="../desk.html">Project desk</a></div>
+    </div>
+    <div class="ending"><span>© <span data-year>2026</span> Praneeth Aravelli</span><a href="#main">Back to top</a></div>
+  </div>
+</footer>
+</body>
+</html>

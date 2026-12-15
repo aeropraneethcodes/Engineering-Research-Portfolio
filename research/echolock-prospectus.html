@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ECHOLOCK · Study plan · Praneeth Aravelli</title>
+  <meta name="description" content="Can the right instruction hide a wrong reply?">
+  <meta name="theme-color" content="#f8f8f5">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff" href="../assets/fonts/Inter_700Bold.woff" crossorigin>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/site.js" defer></script>
+  
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast">
+  <div class="wrap top">
+    <a href="../index.html" class="identity" aria-label="Praneeth Aravelli home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 40" fill="none" aria-hidden="true"><path d="M0 37 16 3h19c9.2 0 13.5 6.1 9 14.6-3.1 5.9-7.4 8.4-15 8.4H17l-5.2 11H0Zm21-19h9.8c4.8 0 6.3-6.5 2.2-6.5h-8.8Z" fill-rule="evenodd" fill="currentColor"/><path d="M23 37 50 3h10l8.6 34H57.5L52 15 36 37Z" fill="currentColor"/><path d="M40 37 47 28h22l-4.2 9Z" fill="#ffca17"/></svg><span>Praneeth Aravelli</span></a>
+    <button class="hamburger" aria-controls="primary" aria-expanded="false" hidden>Menu <span></span></button>
+    <nav id="primary" aria-label="Main"><a href="../index.html">Home</a><a href="../work.html">Projects</a><a href="../research.html" aria-current="page">Research</a><a href="../about.html">About</a><a class="github" href="https://github.com/aeropraneethcodes"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .8C5.7.8.6 5.9.6 12.2c0 5 3.25 9.3 7.78 10.8.56.1.78-.25.78-.55l-.02-2.12c-3.17.69-3.84-1.34-3.84-1.34-.52-1.3-1.27-1.66-1.27-1.66-1.04-.7.08-.7.08-.7 1.15.08 1.75 1.18 1.75 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.52-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.45-2.27 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.3 3.14 1.17a10.9 10.9 0 0 1 5.72 0c2.18-1.47 3.14-1.17 3.14-1.17.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.08 0 4.39-2.68 5.35-5.23 5.64.41.36.78 1.06.78 2.13v3.1c0 .31.2.66.79.55a11.39 11.39 0 0 0-3.63-22.2Z"/></svg>GitHub</a></nav>
+  </div>
+</header>
+<main id="main">
+<article class="wrap article">
+ <header><p class="eyebrow">ECHOLOCK / Study plan</p><h1>Can the right instruction hide a wrong reply?</h1>
+ <p class="byline">Team study &nbsp; · &nbsp; December 2026 &nbsp; · &nbsp; Working draft</p></header>
+ <section><h2>The question</h2><p>Does giving a speech recognizer the correct earlier instruction make it more likely to miss a wrong digit in a noisy reply? We think background noise might increase that risk. Context could also help the recognizer catch mistakes it would otherwise miss.</p><a class="inline" href="../projects/echolock.html">Try the readback example</a></section>
+<section><h2>Keeping the sound identical</h2><p>We plan to begin with Whisper base.en and synthetic readbacks of three-digit codes. We’ll give the model the same audio twice, first without any text and then with the original instruction. Two more comparisons use an unrelated sentence and a different code to check whether the specific number matters.</p><p>The schedule includes ten pairs of codes. Each pair differs in one position, and each code gets a turn as both the right and the wrong reply. That way, one unusually easy or difficult number is less likely to dominate the comparison.</p></section>
+<section><h2>What 800 runs means</h2><p>For 40 exchanges, we plan to compare clean audio with two kinds of fan noise at two levels each. Those five sound conditions and four prompt choices give us 800 scheduled transcriptions. They share 100 audio clips, so many runs are paired observations of the same sound.</p><p>The fans let us vary noise in a controlled setting. They won’t reproduce the full sound of a spacecraft radio link.</p></section>
+<section><h2>How we’ll judge the transcripts</h2><p>For replies with a wrong digit, we’ll count how often the software reports agreement. We’ll look at both directions of change. Did a warning disappear when the model saw the instruction? Did the instruction help it catch a mistake?</p><p>For correct replies, we’ll count false alarms. If a transcript is too unclear to score, we’ll keep it in a separate group and report the fraction we could score. We’ll check the actual digits as well, since a transcript can flag a mismatch while getting the number wrong.</p></section>
+<section><h2>Current stage</h2><p>The pilot is planned. We still need to review the protocol with our sponsor and check the audio and transcription setup before collecting results. If we see a pattern, we’ll check whether it holds up with a new voice and unfamiliar numbers.</p></section>
+
+ <div class="next"><a class="inline" href="../projects/echolock.html">ECHOLOCK project</a><a class="inline" href="../research.html">All research</a></div>
+ </article>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-main">
+      <div><a href="../index.html" class="identity" aria-label="Praneeth Aravelli home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 70 40" fill="none" aria-hidden="true"><path d="M0 37 16 3h19c9.2 0 13.5 6.1 9 14.6-3.1 5.9-7.4 8.4-15 8.4H17l-5.2 11H0Zm21-19h9.8c4.8 0 6.3-6.5 2.2-6.5h-8.8Z" fill-rule="evenodd" fill="currentColor"/><path d="M23 37 50 3h10l8.6 34H57.5L52 15 36 37Z" fill="currentColor"/><path d="M40 37 47 28h22l-4.2 9Z" fill="#ffca17"/></svg><span>Praneeth Aravelli</span></a><p>North Carolina School of Science and Mathematics<br>Class of 2028</p></div>
+      <div class="links"><a href="../work.html">Projects</a><a href="../research.html">Research</a><a href="../about.html">About</a></div>
+      <div class="links"><a href="https://www.linkedin.com/in/praneeth-aravelli-a4b941316/">LinkedIn</a><a href="https://github.com/aeropraneethcodes">GitHub</a><a href="../desk.html">Project desk</a></div>
+    </div>
+    <div class="ending"><span>© <span data-year>2026</span> Praneeth Aravelli</span><a href="#main">Back to top</a></div>
+  </div>
+</footer>
+</body>
+</html>

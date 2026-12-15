@@ -27,24 +27,26 @@
  <figure class="viewer">
   <div class="stage gridfade">
     <i class="cross tl"></i><i class="cross tr"></i><i class="cross bl"></i><i class="cross br"></i>
-    <div class="assembly" role="img" aria-label="Concept render of our navy and yellow ThunderNoodle model rocket">
+    <img src="../assets/thundernoodle.webp" class="build-photo" width="1254" height="1254" alt="ThunderNoodle, our handmade blue model rocket with a yellow nose and spray-painted yellow streak" fetchpriority="high">
+    <div class="assembly" role="img" aria-label="Exploded CAD concept of ThunderNoodle in its original navy and yellow livery" aria-hidden="true">
       <img src="../assets/tip.webp" class="tip" alt="" width="1920" height="1600" fetchpriority="high"><img src="../assets/tube.webp" class="tube" alt="" width="1920" height="1600" fetchpriority="high"><img src="../assets/fins.webp" class="fins" alt="" width="1920" height="1600" fetchpriority="high">
     </div>
     <svg viewBox="0 0 960 800" aria-hidden="true" class="pencil">
-     <g><text x="512" y="128" text-anchor="end" transform="rotate(-5 512 128)">180 mm nose cone</text>
-     <path d="M541 113q94 -32 161 31m-4 -25 6 27 -30 -2"/></g>
+     <g><text x="512" y="128" text-anchor="end" transform="rotate(-5 512 128)">painted nose cone</text>
+     <path d="M541 113q88 -30 159 54m-2 -25 4 27 -30 -3"/></g>
      <g><text x="566" y="636" transform="rotate(-4 566 636)">swept fins</text>
-     <path d="M557 623q-92 28-172 0m21 -10 -24 8 16 17"/></g>
+     <path d="M557 623q-110 33-226 3m20 -12 -24 10 16 17"/></g>
     </svg>
   </div>
   <figcaption class="viewer-bar">
     <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2.8 7.2v10L12 22l9.2-4.8v-10L12 2Zm0 20V12L2.8 7.2M12 12l9.2-4.8M7.6 4.7l9.2 4.8"/></svg>ThunderNoodle<span class="slash">/</span><span class="v-sub">ARC 2027</span></span>
-    <button class="explode" hidden aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1.8 7 10.2-5 10.2 5L12 12 1.8 7Zm0 5L12 17l10.2-5M1.8 17 12 22l10.2-5"/></svg><span>Exploded view</span></button>
+    <button class="explode" hidden aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m1.8 7 10.2-5 10.2 5L12 12 1.8 7Zm0 5L12 17l10.2-5M1.8 17 12 22l10.2-5"/></svg><span>Exploded CAD</span></button>
   </figcaption>
  </figure>
 </div>
 <div class="article-wrap">
- <article class="article wrap"><section id="origin"><h2>Why the nose cone got my attention</h2><p>In an earlier class experiment, our simulations pointed to the shape of the fins as the biggest influence on altitude. When we compared the actual launches, the nose cone length made the biggest difference in that set of flights.</p><p>That surprised me. With a small number of launches, wind and small differences between builds could easily affect the ranking. I wanted to see how much of the disagreement came from the model itself.</p></section>
+ <article class="article wrap"><section><h2>From the drawing to the workbench</h2><p>The blue and yellow paint is what we ended up with. Switch to the exploded CAD view to see the earlier navy design and how the three sections fit together.</p><p class="small">The build image is a cutout from a workshop photo. The two areas hidden in the original were digitally reconstructed.</p></section>
+<section id="origin"><h2>Why the nose cone got my attention</h2><p>In an earlier class experiment, our simulations pointed to the shape of the fins as the biggest influence on altitude. When we compared the actual launches, the nose cone length made the biggest difference in that set of flights.</p><p>That surprised me. With a small number of launches, wind and small differences between builds could easily affect the ranking. I wanted to see how much of the disagreement came from the model itself.</p></section>
 <section id="method"><h2>Same rocket, different answers</h2><p>I ran a separate flight simulation in Scratch for a 105 g model. I kept the rocket the same and changed how far the program advanced the clock at each step.</p><table class="data-table" aria-label="Scratch simulation of a 105 gram class model"><thead><tr><th scope="col">Time step</th><th scope="col">Peak altitude</th><th scope="col">Landing time</th></tr></thead><tbody><tr><th scope="row">0.10 s</th><td>185.25 ft</td><td>56.40 s</td></tr><tr><th scope="row">0.03 s</th><td>179.88 ft</td><td>55.59 s</td></tr><tr><th scope="row">0.01 s</th><td>181.13 ft</td><td>55.97 s</td></tr></tbody></table><p class="small">These are simulated values for the class model. ThunderNoodle is our separate competition build.</p></section>
 <section id="evidence"><h2>A five-foot swing</h2><p>The highest and lowest estimates were 5.37 feet apart. That’s close to the size of the design changes we were comparing in class. The smallest time step didn’t even give the lowest altitude.</p><p>For ThunderNoodle, I’m tracking the model settings alongside the physical design. I want to compare the predicted peak with the altimeter reading and keep track of how far off the prediction is across flights.</p></section>
 </article>

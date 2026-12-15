@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="390" viewBox="0 0 640 390" role="img" aria-label="Illustrative readback. Houston 147. Crew 247.">
+<defs>
+ <linearGradient id="panel" x2=".85" y2="1"><stop stop-color="#243b50"/><stop offset="1" stop-color="#101c28"/></linearGradient>
+ <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#b1c7e3" opacity=".22"/></pattern>
+</defs>
+<rect width="640" height="390" fill="url(#panel)"/><rect width="640" height="390" fill="url(#dots)"/>
+<g fill="#cddce6" font-family="monospace" font-size="17" letter-spacing="3"><text x="56" y="68">HOUSTON</text><text x="56" y="237">CREW REPLY</text></g>
+<g font-family="monospace" font-size="98" letter-spacing="-4" fill="#f5f6f7">
+ <text x="50" y="157"><tspan fill="#ffcf27">1</tspan>47</text><text x="50" y="327"><tspan fill="#ffcf27">2</tspan>47</text>
+</g><path d="M55 195H585" stroke="#c8d4de" opacity=".25"/>
+<g stroke-linecap="round" fill="none" stroke-width="4">
+ <path stroke="#ffce20" d="M255 108h15m8 -5v10m8 -16v22m8 -31v40m8 -50v60m8 -80v100m8 -82v64m8 -44v24m8 -36v48m8 -36v24m8 -16v8m8 -12v16m8 -19v22m8 -42v62m8 -76v90m8 -72v54m8 -39v24m8 -32v40m8 -28v16m8 -13v10m8 -9v8m8 -12v16m8 -28v40m8 -50v60m8 -71v82m8 -83v84m8 -68v52m8 -45v38m8 -29v20m8 -27v34m8 -29v24m8 -17v10m8 -17v24m8 -20v16m8 -12v8m8 -10v12m8 -10v8m8 -6h25"/>
+ <path stroke="#81ceff" d="M255 279h15m8 -6v12m8 -18v24m8 -47v70m8 -49v28m8 -35v42m8 -70v98m8 -90v82m8 -66v50m8 -38v26m8 -19v12m8 -16v20m8 -20v20m8 -39v58m8 -72v86m8 -69v52m8 -38v24m8 -33v42m8 -28v14m8 -13v12m8 -10v8m8 -10v12m8 -24v36m8 -51v66m8 -69v72m8 -83v94m8 -76v58m8 -48v38m8 -29v20m8 -26v32m8 -28v24m8 -17v10m8 -17v24m8 -20v16m8 -12v8m8 -10v12m8 -10v8m8 -5h25"/>
+</g></svg>

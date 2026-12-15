@@ -4,10 +4,11 @@ This is a static portfolio built for GitHub Pages. Publish the repository root o
 
 ## Editing the site
 
-- The homepage is in `index.html`. The three transparent rocket renders share a coordinate system. Preserve their canvas sizes to keep the assembled and exploded views aligned.
-- `work.html` lists six projects. Project stories are in `projects/`. The research index and two proposals live at `research.html` and `research/`.
+- The homepage is in `index.html`. The default build image is a retouched cutout in `assets/thundernoodle.webp`. Only the isolated rocket belongs in the repository. Preserve the shared canvas sizes of the three CAD layers in the exploded view.
+- `work.html` lists six current projects. Rebound remains accessible as an earlier proposal. Project stories are in `projects/`. The research index and study notes live at `research.html` and `research/`.
 - Each HTML file includes its navigation and footer. Shared styles, interaction code and local fonts are in `assets/`.
-- The rocket, satellite, chassis and DropGuard images illustrate design concepts. They are not flight photographs.
+- The painted model rocket is based on a workshop photograph. The exploded rocket, satellite, chassis and DropGuard graphics illustrate concepts.
+- ECHOLOCK is an ongoing research project. The two transcripts and decorative waveforms are examples. The schedule describes planned runs, and no study recordings or internal notes are included.
 - The project desk uses the original `praneeth.desk.v2` localStorage key and version 2 import/export format. Its tasks remain in the current browser and origin. Export a backup before clearing browser data.
 - The font licenses are in `assets/fonts/licenses.txt`.
 

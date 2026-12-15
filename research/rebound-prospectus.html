@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Rebound · Model proposal · Praneeth Aravelli</title>
+  <title>Rebound · Earlier proposal · Praneeth Aravelli</title>
   <meta name="description" content="When has a satellite actually recovered?">
   <meta name="theme-color" content="#f8f8f5">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -23,8 +23,8 @@
 </header>
 <main id="main">
 <article class="wrap article">
- <header><p class="eyebrow">Rebound / Model proposal</p><h1>When has a satellite actually recovered?</h1>
- <p class="byline">Praneeth Aravelli &nbsp; · &nbsp; December 2026 &nbsp; · &nbsp; Working draft</p></header>
+ <header><p class="eyebrow">Rebound / Earlier proposal</p><h1>When has a satellite actually recovered?</h1>
+ <p class="byline">Praneeth Aravelli &nbsp; · &nbsp; December 2026 &nbsp; · &nbsp; Earlier draft</p></header>
  <section><h2>A definition I can test</h2><p>For this model, recovery means completing a scheduled task after a fault. I’d also keep the time of the first successful reboot. The gap between those two events is the quantity I’m interested in.</p></section>
 <section><h2>What the model would track</h2><p>I’d represent the satellite as moving between normal operation, a fault, reboot and a return to work. A new fault could interrupt a task. The model would keep track of whether the interrupted work needs to start over.</p><p>The first comparison would use a temporary fault that clears after a reboot and a persistent fault that can reappear during startup. I’d vary the time needed to restart and the length of uninterrupted operation needed to finish a task.</p></section>
 <section><h2>How I’d check the simulation</h2><p>First I’d try cases with obvious answers. With no faults, the task count should match the number of full task intervals. If an interrupt always occurs before a task can finish and erases all progress, the count should be zero.</p><p>Then I’d introduce random fault times and repeat the simulation. I’d record the fraction of runs completing a task by a fixed deadline, the time to first completion and the share of time spent rebooting.</p></section>

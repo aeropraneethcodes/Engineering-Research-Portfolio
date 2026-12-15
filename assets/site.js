@@ -23,12 +23,24 @@ document.querySelectorAll('.viewer').forEach(viewer => {
   control.hidden = false;
   control.addEventListener('click', () => {
     const open = viewer.classList.toggle('opened');
-    control.querySelector('span').textContent = open ? 'Assembled view' : 'Exploded view';
+    control.querySelector('span').textContent = open ? 'Show build' : 'Exploded CAD';
     control.setAttribute('aria-pressed', String(open));
-    viewer.querySelector('.assembly').setAttribute('aria-label', open
-      ? 'Exploded concept with the nose cone, upper body and fin section separated.'
-      : 'Assembled ThunderNoodle model rocket concept.');
+    viewer.querySelector('.build-photo').setAttribute('aria-hidden', String(open));
+    viewer.querySelector('.assembly').setAttribute('aria-hidden', String(!open));
   });
+});
+
+document.querySelectorAll('.readback').forEach(demo => {
+  const modes = demo.querySelectorAll('[data-mode]');
+  modes.forEach(button => button.addEventListener('click', () => {
+    const prior = button.dataset.mode === 'prior';
+    modes.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+    demo.classList.toggle('prior', prior);
+    demo.querySelector('.read-result').textContent = prior ? '147' : '247';
+    demo.querySelector('.read-explain').textContent = prior
+      ? 'The transcript repeats Houston’s code. The crew still said 247, but the mismatch has disappeared.'
+      : 'The transcript matches what the crew said. The mismatch with Houston is visible.';
+  }));
 });
 const filters = document.querySelectorAll('[data-filter]');
 filters.forEach(button => button.addEventListener('click', () => {
