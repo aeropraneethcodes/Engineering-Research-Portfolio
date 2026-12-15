@@ -17,3 +17,7 @@ This is a static portfolio built for GitHub Pages. Publish the repository root o
 The plot uses the [project data snapshot](https://github.com/aeropraneethcodes/flamex-intelligence/blob/ffaa495c786286a3548bb60fb22f3c0b5c30aa71/FlameX_Intelligence/data/flame_intelligence_master.csv). Of 274 records, 258 contain both initial oxygen fraction and burning rate. The two fits are ordinary least squares with intercept, using oxygen as a fraction. Residual variance is the sum of squared residuals divided by n − 2 in each group. For the sensitivity check, exclude Cook’s distances above 4/258 in the fuel-by-oxygen interaction model and refit both lines. Rate units in the supplied CSV are ambiguous.
 
 Both the static `assets/flex.svg` thumbnail and the interactive SVG in `projects/flamex.html` show the full dataset used for the comparison. Update both plots and the counts in `assets/site.js` when changing the dataset.
+
+## Updating shared assets
+
+HTML references the CSS and JavaScript copies with the first ten hex digits of each file’s SHA-256 in its filename. When editing site.css, site.js or desk.js, copy the updated file to its new hashed name alongside the original, then update the corresponding references across all HTML pages in the same commit. This keeps older cached pages working during a deployment.
